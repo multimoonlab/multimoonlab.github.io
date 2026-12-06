@@ -59,7 +59,7 @@ body {
 #layout-menu a {
   display: inline-block;
   line-height: 1.65em;
-  color: #527bbd;
+  color: #1d4699;
   text-decoration: none;
 }
 
@@ -68,7 +68,7 @@ body {
 }
 
 #layout-menu a.current {
-  color: #022b6d;
+  color: #001a7a;
   border-bottom: 1px solid #808080;
 }
 
@@ -87,6 +87,17 @@ body {
   padding-bottom: 0.35em;
   margin-bottom: 1.4em;
   border-bottom: 3px double #808080;
+}
+
+#toptitle.toptitle-inline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.3em 0.9em;
+}
+
+#toptitle.toptitle-inline #subtitle {
+  margin-top: 0;
 }
 
 #toptitle h1 {
@@ -109,7 +120,7 @@ body {
 
 /* Headings */
 h1, h2, h3 {
-  color: #527bbd;
+  color: #0022aa;
   font-weight: bold;
   line-height: 1.15;
   margin-top: 1.1em;
@@ -143,7 +154,7 @@ p {
 }
 
 a {
-  color: #224b8d;
+  color: #0022aa;
   text-decoration: none;
 }
 
@@ -152,7 +163,7 @@ a:hover {
 }
 
 a:focus-visible {
-  outline: 1px solid #224b8d;
+  outline: 1px solid #0022aa;
   outline-offset: 2px;
 }
 
@@ -181,6 +192,7 @@ li p {
 
 /* Publication / manuscript & project entries */
 .item-title {
+  color: #0022aa;
   font-weight: normal;
 }
 
