@@ -6,9 +6,9 @@
 
 ```text
 multimoonlab.github.io/
-├── index.html                           # 首页（Multimoon Lab 简介、三大方向、代表手稿、联系方式）
+├── index.html                           # 首页（Multimoon Lab 简介、代表论文、两大方向、联系方式）
 ├── manuscripts.html                     # 手稿与专著总目录
-├── projects.html                        # 三大研究项目总览
+├── projects.html                        # 两大研究项目总览
 ├── style.css                            # 全局 jemdoc 风格样式表
 ├── files/
 │   ├── witsenhausen-comb.pdf            # Witsenhausen 手稿 PDF
@@ -18,9 +18,8 @@ multimoonlab.github.io/
 │   ├── zero-delay-gaussian.html         # Zero-Delay Gaussian 介绍页
 │   └── witsenhausen-comb.html           # Witsenhausen 介绍页
 └── projects/
-    ├── ai-assisted-theory.html          # AI-Assisted Theoretical Research 项目页
-    ├── elimination-geometry.html        # Elimination Geometry 项目页与专著介绍
-    └── ai-life.html                     # AI Life 项目页
+    ├── ai-assisted-theory.html          # AI-Assisted Research 项目页（含 Elimination Geometry）
+    └── ai-consciousness.html            # AI Consciousness 项目页
 ```
 
 ## 日常更新方式
