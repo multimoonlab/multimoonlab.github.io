@@ -29,11 +29,11 @@ body {
 
 /* Left sidebar navigation */
 #layout-menu {
-  flex: 0 0 168px;
+  flex: 0 0 206px;
   background: #f6f6f6;
   border-right: 1px solid #dddddd;
   padding: 0.75em 14px 2em 14px;
-  font-size: 0.98em;
+  font-size: 0.96em;
   text-align: left;
   white-space: nowrap;
 }
@@ -233,7 +233,7 @@ li p {
 }
 
 .infoblock > .blockcontent {
-  background: #ffffee;
+  background: #ffffff;
 }
 
 .codeblock > .blockcontent {

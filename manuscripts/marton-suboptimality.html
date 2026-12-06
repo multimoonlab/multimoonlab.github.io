@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sub-optimality of Marton's Inner Bound for the Two-Receiver Broadcast Channel — Multimoon Lab.">
+  <title>Sub-optimality of Marton's Inner Bound — Multimoon Lab</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <div class="page-layout">
+    <nav id="layout-menu" aria-label="Site navigation">
+      <div class="menu-group">
+        <div class="menu-category">Multimoon Lab</div>
+        <div class="menu-item"><a href="../index.html">Home</a></div>
+      </div>
+      <div class="menu-group">
+        <div class="menu-category">Research</div>
+        <div class="menu-item"><a href="../manuscripts.html" class="current">Manuscripts</a></div>
+      </div>
+      <div class="menu-group">
+        <div class="menu-category">Projects</div>
+        <div class="menu-item"><a href="../projects.html">Overview</a></div>
+        <div class="menu-item"><a href="../projects/ai-assisted-theory.html">AI-Assisted Theory</a></div>
+        <div class="menu-item"><a href="../projects/elimination-geometry.html">Elimination Geometry</a></div>
+        <div class="menu-item"><a href="../projects/ai-life.html">AI Life</a></div>
+      </div>
+    </nav>
+
+    <main id="layout-content">
+      <div id="toptitle">
+        <h1>Sub-optimality of Marton&rsquo;s Inner Bound for the Two-Receiver Broadcast Channel</h1>
+        <div id="subtitle">
+          <a href="https://arxiv.org/abs/2608.19869" target="_blank" rel="noopener">[arXiv:2608.19869]</a>
+          <a href="https://arxiv.org/pdf/2608.19869" target="_blank" rel="noopener">[PDF (arXiv)]</a>
+          <a href="https://github.com/yanxiaoliu-mike/Suboptimality_Marton" target="_blank" rel="noopener">[Code]</a>
+          <a href="../manuscripts.html">[&larr; All Manuscripts]</a>
+        </div>
+      </div>
+
+      <div class="meta-list">
+        <p><span class="meta-label">Authors:</span> Mian Huang (Multimoon Lab), Yanxiao Liu (Imperial College London), Yi Liu (CUHK)</p>
+        <p><span class="meta-label">Status:</span> Preprint / Submitted to IEEE Transactions on Information Theory (August 2026)</p>
+        <p><span class="meta-label">Program:</span> <a href="../projects/ai-assisted-theory.html">AI-Assisted Theoretical Research</a></p>
+      </div>
+
+      <h2>Abstract</h2>
+      <p>
+        Marton&rsquo;s inner bound, the best-known achievable region for a general discrete memoryless broadcast channel,
+        was proposed by Katalin Marton in 1979, and whether it always achieves the capacity region has remained open since then.
+        In this paper, we establish its strict sub-optimality: we show that the capacity region of some discrete memoryless
+        broadcast channels can be strictly larger than Marton&rsquo;s inner bound.
+      </p>
+
+      <h2>Main Contributions</h2>
+      <ul>
+        <li>
+          <b>Fixed-input two-letter separation:</b> Identifies an explicit ternary-input, ternary-output broadcast channel
+          and input distribution <i>p</i><sup>*</sup> where the two-letter Marton sum-rate strictly exceeds twice the one-letter
+          Marton sum-rate (gap &gt; 2.82 &times; 10<sup>&minus;6</sup> nats), certified via exact rational arithmetic and
+          outward-rounded MPFR calculations.
+        </li>
+        <li>
+          <b>Counterexample to the Markovity conjecture:</b> Shows that the same ternary base channel violates the
+          Markovity / rectangular-mapping conjecture (<i>I</i>(<i>U</i>; <i>V</i> | <i>X</i>) = 0) of Gohari, Liu, and Nair (2025).
+        </li>
+        <li>
+          <b>Gradient shaping &amp; constraint removal:</b> Introduces a general receiver-revealed channel construction
+          converting any fixed-input multiletter separation into an <i>unconstrained</i> finite discrete memoryless
+          broadcast channel <i>T</i>&tilde; satisfying <i>M</i><sub><i>T</i>&tilde;<sup>&otimes;2</sup></sub> &gt; 2<i>M</i><sub><i>T</i>&tilde;</sub>,
+          proving strict containment of the complete one-letter Marton region inside the capacity region.
+        </li>
+        <li>
+          <b>AI-guided structural search:</b> The counterexamples were discovered iteratively using AI-assisted search
+          guided by <a href="../projects/elimination-geometry.html">Elimination Geometry</a>, progressing from the failure
+          of the Markovity conjecture to local and global non-additivity and finally to strict sub-optimality.
+        </li>
+      </ul>
+
+      <h2>Resources</h2>
+      <ul>
+        <li>Preprint on arXiv: <a href="https://arxiv.org/abs/2608.19869" target="_blank" rel="noopener">arXiv:2608.19869 [cs.IT]</a></li>
+        <li>Companion counterexample note: <a href="https://arxiv.org/abs/2608.13170" target="_blank" rel="noopener">Counterexamples to the Markovity Conjecture (arXiv:2608.13170)</a></li>
+        <li>Verification &amp; reproduction code: <a href="https://github.com/yanxiaoliu-mike/Suboptimality_Marton" target="_blank" rel="noopener">github.com/yanxiaoliu-mike/Suboptimality_Marton</a></li>
+      </ul>
+
+      <h2>BibTeX</h2>
+      <div class="codeblock">
+        <div class="blockcontent">
+<pre>@article{huang2026marton,
+  title   = {Sub-optimality of {Marton}'s Inner Bound for the Two-Receiver Broadcast Channel},
+  author  = {Huang, Mian and Liu, Yanxiao and Liu, Yi},
+  journal = {arXiv preprint arXiv:2608.19869},
+  year    = {2026}
+}</pre>
+        </div>
+      </div>
+
+      <div id="footer">
+        <div id="footer-text">
+          Multimoon Lab &middot; <a href="../manuscripts.html">Manuscripts</a> &middot; <a href="../index.html">Home</a>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

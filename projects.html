@@ -3,21 +3,27 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Ongoing and archived research projects from the Lab.">
-  <title>Projects — Research Lab</title>
+  <meta name="description" content="Research programs at Multimoon Lab: AI-Assisted Theoretical Research, Elimination Geometry, and AI Life.">
+  <title>Projects — Multimoon Lab</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <div class="page-layout">
     <nav id="layout-menu" aria-label="Site navigation">
       <div class="menu-group">
-        <div class="menu-category">Lab</div>
+        <div class="menu-category">Multimoon Lab</div>
         <div class="menu-item"><a href="index.html">Home</a></div>
       </div>
       <div class="menu-group">
         <div class="menu-category">Research</div>
         <div class="menu-item"><a href="manuscripts.html">Manuscripts</a></div>
-        <div class="menu-item"><a href="projects.html" class="current">Projects</a></div>
+      </div>
+      <div class="menu-group">
+        <div class="menu-category">Projects</div>
+        <div class="menu-item"><a href="projects.html" class="current">Overview</a></div>
+        <div class="menu-item"><a href="projects/ai-assisted-theory.html">AI-Assisted Theory</a></div>
+        <div class="menu-item"><a href="projects/elimination-geometry.html">Elimination Geometry</a></div>
+        <div class="menu-item"><a href="projects/ai-life.html">AI Life</a></div>
       </div>
     </nav>
 
@@ -25,71 +31,57 @@
       <div id="toptitle">
         <h1>Projects</h1>
         <div id="subtitle">
-          <a href="#active">[Active Projects]</a>
-          <a href="#archived">[Past Projects]</a>
+          <a href="projects/ai-assisted-theory.html">[AI-Assisted Theoretical Research]</a>
+          <a href="projects/elimination-geometry.html">[Elimination Geometry]</a>
+          <a href="projects/ai-life.html">[AI Life]</a>
         </div>
       </div>
 
       <p>
-        Overview of ongoing research themes, open software prototypes, and expository projects in the lab.
-        Projects with dedicated write-ups link to standalone pages below.
+        Multimoon Lab organizes its work around three long-term research programs.
+        Each program has a dedicated overview page with its problem framing, current status, and associated manuscripts.
       </p>
 
-      <h2 id="active">Active Projects</h2>
+      <h2 id="ai-assisted-theory">AI-Assisted Theoretical Research</h2>
+      <p>
+        Using AI-guided structural search, proof synthesis, and rigorous numerical certification
+        (exact rational and interval/ball arithmetic) to make progress on classical open theoretical problems.
+        Recent milestones are in information theory and stochastic control (Marton&rsquo;s inner bound,
+        Witsenhausen&rsquo;s counterexample, and zero-delay vector Gaussian JSCC), with ongoing explorations
+        extending into theoretical mathematics, theoretical physics, and computational complexity
+        (including NP-type hard problems).
+      </p>
+      <p>
+        <a href="projects/ai-assisted-theory.html">[Project Page]</a>
+        <a href="manuscripts.html#ai-assisted-theory">[Manuscripts]</a>
+      </p>
 
-      <div class="infoblock">
-        <div class="blocktitle">Project 1 &middot; Active (2025&ndash;Present)</div>
-        <div class="blockcontent">
-          <p>
-            <a class="item-title" href="projects/sample-project.html"><b>Reproducible Numerical Benchmarks</b></a>
-            <span class="item-links">
-              <a href="projects/sample-project.html">[Project Page]</a>
-              <a href="#">[GitHub]</a>
-              <a href="manuscripts/sample-manuscript.html">[Manuscript]</a>
-            </span>
-          </p>
-          <p>
-            A lightweight suite of reference datasets, fixed train/test splits, and plotting scripts used across
-            our manuscripts. The goal is to allow any figure or table in a paper to be regenerated from a clean
-            environment with a single command.
-          </p>
-        </div>
-      </div>
+      <h2 id="elimination-geometry">Elimination Geometry (EG)</h2>
+      <p>
+        A foundational mathematical framework characterizing when local optimality, partial observation,
+        or structural elimination obstructs global realizability&mdash;and how certificates, quotient geometries,
+        and operation-closed interfaces repair or bound that obstruction across statistical learning,
+        decision systems, and AI.
+      </p>
+      <p>
+        <a href="projects/elimination-geometry.html">[Project Page]</a>
+        <a href="https://arxiv.org/abs/2608.17646" target="_blank" rel="noopener">[Monograph (arXiv)]</a>
+      </p>
 
-      <div class="infoblock" id="theory-notes">
-        <div class="blocktitle">Project 2 &middot; Active (2026&ndash;Present)</div>
-        <div class="blockcontent">
-          <p>
-            <b>Open Theory Notes</b>
-            <span class="item-links">
-              <a href="manuscripts.html#notes">[Notes]</a>
-              <a href="#">[Repository]</a>
-            </span>
-          </p>
-          <p>
-            Self-contained expository write-ups collecting full proofs, edge-case counterexamples, and background
-            lemmas that do not fit into short conference papers. Maintained continuously as living PDFs and HTML notes.
-          </p>
-        </div>
-      </div>
-
-      <h2 id="archived">Past Projects</h2>
-      <ul>
-        <li>
-          <b>Low-Rank Approximations for Parametric Systems</b>
-          <span class="item-links">
-            <a href="#">[Code]</a>
-            <a href="manuscripts.html#papers">[Paper]</a>
-          </span>
-          <span class="item-note">
-            2024&ndash;2025. Studied sample-efficient surrogates and error certification for structured physical models.
-          </span>
-        </li>
-      </ul>
+      <h2 id="ai-life">AI Life</h2>
+      <p>
+        A falsifiable, substrate-independent architectural program separating intelligent processes,
+        autonomous agents, and operational artificial lifeforms. Current engineering and empirical work
+        proceeds along two decoupled tracks: deterministic operational-consciousness control kernels
+        and the emergence of evaluative control signals under survival selection pressure.
+      </p>
+      <p>
+        <a href="projects/ai-life.html">[Project Page]</a>
+      </p>
 
       <div id="footer">
         <div id="footer-text">
-          Research Lab &middot; <a href="index.html">Back to Home</a>
+          Multimoon Lab &middot; <a href="index.html">Back to Home</a>
         </div>
       </div>
     </main>

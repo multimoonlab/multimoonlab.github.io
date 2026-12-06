@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Zero-Delay Vector Gaussian Joint Source-Channel Coding — Multimoon Lab.">
+  <title>Zero-Delay Vector Gaussian JSCC — Multimoon Lab</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <div class="page-layout">
+    <nav id="layout-menu" aria-label="Site navigation">
+      <div class="menu-group">
+        <div class="menu-category">Multimoon Lab</div>
+        <div class="menu-item"><a href="../index.html">Home</a></div>
+      </div>
+      <div class="menu-group">
+        <div class="menu-category">Research</div>
+        <div class="menu-item"><a href="../manuscripts.html" class="current">Manuscripts</a></div>
+      </div>
+      <div class="menu-group">
+        <div class="menu-category">Projects</div>
+        <div class="menu-item"><a href="../projects.html">Overview</a></div>
+        <div class="menu-item"><a href="../projects/ai-assisted-theory.html">AI-Assisted Theory</a></div>
+        <div class="menu-item"><a href="../projects/elimination-geometry.html">Elimination Geometry</a></div>
+        <div class="menu-item"><a href="../projects/ai-life.html">AI Life</a></div>
+      </div>
+    </nav>
+
+    <main id="layout-content">
+      <div id="toptitle">
+        <h1>Zero-Delay Vector Gaussian Joint Source&ndash;Channel Coding: Affine Optimality, Exact Low-SNR Scaling, and Certified Separation from OPTA</h1>
+        <div id="subtitle">
+          <a href="../files/zero-delay-gaussian-jscc.pdf" target="_blank" rel="noopener">[PDF]</a>
+          <a href="../manuscripts.html">[&larr; All Manuscripts]</a>
+        </div>
+      </div>
+
+      <div class="meta-list">
+        <p><span class="meta-label">Authors:</span> Mian Huang (Multimoon Lab), Xueqin Wang (USTC)</p>
+        <p><span class="meta-label">Status:</span> Working manuscript, November 2026</p>
+        <p><span class="meta-label">Program:</span> <a href="../projects/ai-assisted-theory.html">AI-Assisted Theoretical Research</a></p>
+      </div>
+
+      <h2>Abstract</h2>
+      <p>
+        When does a single use of a vector Gaussian channel admit an optimal affine encoder?
+        For a Gaussian source with positive-definite covariance, white Gaussian noise, and a total transmit-energy constraint,
+        we show that an affine encoder minimizes mean-square error over all Borel encoders exactly when it attains
+        Shannon&rsquo;s separation limit (OPTA). Whenever this condition fails, allocating a small amount of energy to a rare
+        source event improves on the best affine code. A two-dimensional example gives a counterexample to Corollary&nbsp;8
+        of Akyol et&nbsp;al. (2014) for matched dimensions and anisotropic source covariance.
+      </p>
+      <p>
+        For a standard Gaussian source, let <i>P</i> be the SNR per real channel use and &Delta;(<i>P</i>) the gain in per-symbol
+        distortion over the best affine code. In 1:2 bandwidth expansion and 2:1 compression, &Delta;(<i>P</i>) &gt; 0 for every
+        <i>P</i> &gt; 0, yet ln(1/&Delta;(<i>P</i>)) ~ <i>c</i>&nbsp;ln(1/<i>P</i>)/<i>P</i><sup>2</sup> as <i>P</i> &darr; 0.
+        The constant is 1 in expansion and 4 in compression; in total transmit energy, both constants equal 4.
+        A deterministic Borel encoder attains the optimum, and unequal dimensions give a strict gap above OPTA for isotropic
+        sources. At 0&nbsp;dB, a coset-strip converse for expansion and a R&eacute;nyi&ndash;Neyman&ndash;Pearson converse for compression,
+        paired with explicit encoders, give the respective certified distortion intervals [0.2606,&nbsp;0.3243] and
+        [0.7077,&nbsp;0.7499985].
+      </p>
+
+      <h2>Main Contributions</h2>
+      <ul>
+        <li>
+          <b>Necessary and sufficient characterization of affine optimality:</b> Over all Borel encoders, an affine encoder is
+          MSE-optimal if and only if it attains Shannon&rsquo;s separation bound (OPTA).
+        </li>
+        <li>
+          <b>Counterexample for matched dimensions:</b> Exhibits a 2D anisotropic Gaussian source under a matched 2:2 channel
+          disproving Corollary&nbsp;8 of Akyol et&nbsp;al. (2014).
+        </li>
+        <li>
+          <b>Exact non-perturbative low-SNR scaling:</b> Establishes strictly positive nonlinear gains at all <i>P</i> &gt; 0
+          in both 1:2 expansion and 2:1 compression, with matching sharp asymptotic exponent
+          ln(1/&Delta;(<i>P</i>)) ~ <i>c</i>&nbsp;ln(1/<i>P</i>)/<i>P</i><sup>2</sup> as <i>P</i> &darr; 0.
+        </li>
+        <li>
+          <b>Certified distortion enclosures at 0&nbsp;dB:</b> Combines coset-strip and R&eacute;nyi&ndash;Neyman&ndash;Pearson converses
+          with explicit encoders and ball arithmetic to certify strict separation from OPTA:
+          [0.2606,&nbsp;0.3243] (1:2 expansion) and [0.7077,&nbsp;0.7499985] (2:1 compression).
+        </li>
+      </ul>
+
+      <h2>Resources</h2>
+      <ul>
+        <li>Working manuscript PDF: <a href="../files/zero-delay-gaussian-jscc.pdf" target="_blank" rel="noopener">zero-delay-gaussian-jscc.pdf</a> (1.0&nbsp;MB)</li>
+      </ul>
+
+      <h2>BibTeX</h2>
+      <div class="codeblock">
+        <div class="blockcontent">
+<pre>@misc{huang2026zerodelay,
+  title  = {Zero-Delay Vector Gaussian Joint Source--Channel Coding: Affine Optimality, Exact Low-SNR Scaling, and Certified Separation from OPTA},
+  author = {Huang, Mian and Wang, Xueqin},
+  year   = {2026},
+  note   = {Working manuscript, Multimoon Lab}
+}</pre>
+        </div>
+      </div>
+
+      <div id="footer">
+        <div id="footer-text">
+          Multimoon Lab &middot; <a href="../manuscripts.html">Manuscripts</a> &middot; <a href="../index.html">Home</a>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
