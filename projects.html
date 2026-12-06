@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ongoing and archived research projects from the Lab.">
+  <title>Projects — Research Lab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-layout">
+    <nav id="layout-menu" aria-label="Site navigation">
+      <div class="menu-group">
+        <div class="menu-category">Lab</div>
+        <div class="menu-item"><a href="index.html">Home</a></div>
+      </div>
+      <div class="menu-group">
+        <div class="menu-category">Research</div>
+        <div class="menu-item"><a href="manuscripts.html">Manuscripts</a></div>
+        <div class="menu-item"><a href="projects.html" class="current">Projects</a></div>
+      </div>
+    </nav>
+
+    <main id="layout-content">
+      <div id="toptitle">
+        <h1>Projects</h1>
+        <div id="subtitle">
+          <a href="#active">[Active Projects]</a>
+          <a href="#archived">[Past Projects]</a>
+        </div>
+      </div>
+
+      <p>
+        Overview of ongoing research themes, open software prototypes, and expository projects in the lab.
+        Projects with dedicated write-ups link to standalone pages below.
+      </p>
+
+      <h2 id="active">Active Projects</h2>
+
+      <div class="infoblock">
+        <div class="blocktitle">Project 1 &middot; Active (2025&ndash;Present)</div>
+        <div class="blockcontent">
+          <p>
+            <a class="item-title" href="projects/sample-project.html"><b>Reproducible Numerical Benchmarks</b></a>
+            <span class="item-links">
+              <a href="projects/sample-project.html">[Project Page]</a>
+              <a href="#">[GitHub]</a>
+              <a href="manuscripts/sample-manuscript.html">[Manuscript]</a>
+            </span>
+          </p>
+          <p>
+            A lightweight suite of reference datasets, fixed train/test splits, and plotting scripts used across
+            our manuscripts. The goal is to allow any figure or table in a paper to be regenerated from a clean
+            environment with a single command.
+          </p>
+        </div>
+      </div>
+
+      <div class="infoblock" id="theory-notes">
+        <div class="blocktitle">Project 2 &middot; Active (2026&ndash;Present)</div>
+        <div class="blockcontent">
+          <p>
+            <b>Open Theory Notes</b>
+            <span class="item-links">
+              <a href="manuscripts.html#notes">[Notes]</a>
+              <a href="#">[Repository]</a>
+            </span>
+          </p>
+          <p>
+            Self-contained expository write-ups collecting full proofs, edge-case counterexamples, and background
+            lemmas that do not fit into short conference papers. Maintained continuously as living PDFs and HTML notes.
+          </p>
+        </div>
+      </div>
+
+      <h2 id="archived">Past Projects</h2>
+      <ul>
+        <li>
+          <b>Low-Rank Approximations for Parametric Systems</b>
+          <span class="item-links">
+            <a href="#">[Code]</a>
+            <a href="manuscripts.html#papers">[Paper]</a>
+          </span>
+          <span class="item-note">
+            2024&ndash;2025. Studied sample-efficient surrogates and error certification for structured physical models.
+          </span>
+        </li>
+      </ul>
+
+      <div id="footer">
+        <div id="footer-text">
+          Research Lab &middot; <a href="index.html">Back to Home</a>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
